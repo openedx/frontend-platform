@@ -286,4 +286,5 @@ export function configure(options) {
   }
 
   handleRtl();
+  globalThis.document.documentElement.lang = getLocale();
 }
